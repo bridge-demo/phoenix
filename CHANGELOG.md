@@ -1,5 +1,12 @@
 # Changelog
 
+## [23.3.1](https://github.com/Arize-ai/phoenix/compare/arize-phoenix-v23.3.0...arize-phoenix-v23.3.1) (2026-12-24)
+
+
+### Bug Fixes
+
+* **cost:** update built-in model token prices ([#19140](https://github.com/Arize-ai/phoenix/issues/19140)) ([281badc](https://github.com/Arize-ai/phoenix/commit/281badc1ebfa189cfb717fa55d64e00dc230a350))
+
 ## [23.3.0](https://github.com/Arize-ai/phoenix/compare/arize-phoenix-v23.2.0...arize-phoenix-v23.3.0) (2026-12-23)
 
 
